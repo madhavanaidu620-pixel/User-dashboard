@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Madhava Naidu",
+    "email": "madhava@example.com",
+    "phone": "9876543210",
+    "company": { "name": "DevWorld" },
+    "address": {
+      "city": "Hyderabad",
+      "street": "MG Road",
+      "geo": { "lat": "17.3850", "lng": "78.4867" }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ananya Sharma",
+    "email": "ananya@techmail.com",
+    "phone": "9123456789",
+    "company": { "name": "NextGen Labs" },
+    "address": {
+      "city": "Bengaluru",
+      "street": "Church Street",
+      "geo": { "lat": "12.9716", "lng": "77.5946" }
+    }
+  },
+  {
+    "id": 3,
+    "name": "Rohan Patel",
+    "email": "rohan@example.com",
+    "phone": "9998887777",
+    "company": { "name": "CloudConnect" },
+    "address": {
+      "city": "Pune",
+      "street": "FC Road",
+      "geo": { "lat": "18.5204", "lng": "73.8567" }
+    }
+  }
+]
